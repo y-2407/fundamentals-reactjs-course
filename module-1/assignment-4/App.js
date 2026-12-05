@@ -1,0 +1,10 @@
+
+const names = ['alice', 'bob', 'carol'];
+
+const capitalized = names.map(name =>
+  name[0].toUpperCase() + name.slice(1)
+);
+
+console.log(capitalized);
+
+document.getElementById("output").textContent = capitalized.join(", ");
