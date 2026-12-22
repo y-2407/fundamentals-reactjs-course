@@ -1,0 +1,9 @@
+Fundamentals of React.js
+Module 2 - React Basics
+
+Completed assignments: 1-6
+
+GitHub Repository:
+https://github.com/y-2407/fundamentals-reactjs-course.git
+
+The module 2 React application and all six assignment solutions are available in the module-2 folder of the repository.

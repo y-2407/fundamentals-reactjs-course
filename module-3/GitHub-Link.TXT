@@ -1,0 +1,9 @@
+Fundamentals of React.js
+Module 3 - React Hooks
+
+Completed assignments: 1-4
+
+GitHub Repository:
+https://github.com/y-2407/fundamentals-reactjs-course.git
+
+The module 3 React application and all four assignment solutions are available in the module-3 folder of the repository.

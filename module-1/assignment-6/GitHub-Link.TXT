@@ -1,0 +1,8 @@
+Module 1 - JavaScript Foundations
+
+Completed assignments: 1-6
+
+GitHub Repository Link:
+https://github.com/y-2407/fundamentals-reactjs-course.git
+
+All six assignments are available in the module-1 folder of the repository.
