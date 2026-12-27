@@ -1,0 +1,9 @@
+Fundamentals of React.js
+Module 4 - Component Architecture
+
+Completed assignments: 1-5
+
+GitHub Repository:
+https://github.com/y-2407/fundamentals-reactjs-course.git
+
+All five assignments are included in the module-4 folder of the repository.

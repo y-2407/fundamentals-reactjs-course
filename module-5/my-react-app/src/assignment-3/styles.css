@@ -1,0 +1,36 @@
+.navbar {
+  background-color: #333;
+  padding: 15px;
+  text-align: center;
+}
+
+.navbar a {
+  color: white;
+  margin: 15px;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: yellow;
+}
+
+.home-page {
+  padding: 25px;
+  background-color: #cb94d9;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.about-page {
+  padding: 25px;
+  background-color: #98c0ee;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.contact-page {
+  padding: 25px;
+  background-color: #9ef0c3;
+  border-radius: 8px;
+  margin-top: 20px;
+}

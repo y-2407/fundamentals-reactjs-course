@@ -1,0 +1,17 @@
+Assignment 3 - Multi-Page React Application
+
+In this assignmment, I created a basic React application that 
+contains 3 pages, a Home page, an About page and a Contact page.
+I made a separate component for each page and created a Navbar
+to navigate between the pages.
+
+I studied the given material and from it I learned helpful concepts.
+I used React Router with BrowserRouter, Routes, Route, and Link to handle navigation
+without having to reload the page. I also used CSS to style my application
+and give each page a background color while making sure the Navbar stays consistent.
+
+One of the things I needed to focus on was making sure that the navigation links
+matched the routes and that each page displayed correctly. It wasn't too challenging
+or difficult since I learned what was needed to do this. This assignment helped me 
+understand how React Router works and how to organize different pages into separate
+components.
